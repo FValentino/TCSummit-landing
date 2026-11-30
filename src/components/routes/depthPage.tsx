@@ -25,7 +25,7 @@ export default function DepthPage({
   children,
 }: DepthPageProps) {
   return (
-    <main className="mx-auto w-full max-w-4xl px-6 pb-24 pt-28">
+    <main className="mx-auto w-full max-w-4xl px-6 py-10">
       <Link
         href="/"
         className="inline-flex items-center text-sm font-semibold text-[#03f5ff] hover:underline"
