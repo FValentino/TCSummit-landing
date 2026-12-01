@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 import { Saira, Orbitron, Inter } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 
 const saira = Saira({
   subsets: ["latin"],
@@ -41,6 +42,7 @@ export default function RootLayout({
         w-full max-w-screen bg-[#002c6b] text-white overflow-x-hidden relative`}
       >
         {children}
+        <Analytics />
       </body>
     </html>
   );
